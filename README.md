@@ -41,12 +41,6 @@ This notebook introduces core statistical concepts including data types, measure
 - **Right Skewness** (Positive skew) - Tail on the right
 - **Left Skewness** (Negative skew)-  Tail on the left
 
-# Right Skewed
-data = [1,1,1,1,1,2,2,2,2,3,3,3,4,4,5]
-
-# Left Skewed
-data = [1,2,2,3,3,3,4,4,4,4,5,5,5,5,5]
-
 ### 6. Distribution Types
 
 Uniform Distribution — All values have similar frequencies
